@@ -1,0 +1,17 @@
+# Secrets and personal data
+.env
+*.enc
+profiles/
+tasks.json
+storage_state*.json
+*.key
+
+# Logs and screenshots (can contain order or account details)
+logs/
+screenshots/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
